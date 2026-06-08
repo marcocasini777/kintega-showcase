@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b0b0a"/><stop offset="100%" stop-color="#15251d"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1d1d1b"/><stop offset="100%" stop-color="#27352e"/></linearGradient>
+    <style>
+      .title{font-family:Inter,Arial,sans-serif;font-size:42px;font-weight:800;fill:#fff}
+      .subtitle{font-family:Inter,Arial,sans-serif;font-size:18px;fill:#b7b7ae}
+      .box{fill:url(#card);stroke:#3b4a42;stroke-width:2;rx:22}
+      .box2{fill:#111827;stroke:#374151;stroke-width:2;rx:22}
+      .ext{fill:#31270b;stroke:#facc15;stroke-width:2;rx:22}
+      .text{font-family:Inter,Arial,sans-serif;font-size:19px;font-weight:700;fill:#fff}
+      .small{font-family:Inter,Arial,sans-serif;font-size:14px;fill:#c9c9c0}
+      .arrow{stroke:#facc15;stroke-width:3;fill:none;marker-end:url(#arr)}
+      .arrow2{stroke:#22c55e;stroke-width:3;fill:none;marker-end:url(#arr2)}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#facc15"/></marker>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#22c55e"/></marker>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <text x="70" y="80" class="title">Kintega Architecture Overview</text>
+  <text x="70" y="112" class="subtitle">Next.js SaaS with offerwall providers, credits wallet, rewards, fraud checks and admin profitability controls</text>
+
+  <rect x="70" y="170" width="260" height="150" class="box"/><text x="100" y="210" class="text">User Web App</text><text x="100" y="240" class="small">Landing, auth, dashboard</text><text x="100" y="264" class="small">Earn, surveys, wallet</text><text x="100" y="288" class="small">Goals and rewards</text>
+  <rect x="70" y="390" width="260" height="150" class="box"/><text x="100" y="430" class="text">Admin Console</text><text x="100" y="460" class="small">Users, providers, tasks</text><text x="100" y="484" class="small">Fraud reviews, redemptions</text><text x="100" y="508" class="small">Profitability controls</text>
+
+  <rect x="450" y="130" width="310" height="170" class="box2"/><text x="485" y="175" class="text">Next.js App Router</text><text x="485" y="210" class="small">Server components</text><text x="485" y="234" class="small">Route handlers</text><text x="485" y="258" class="small">Server actions</text>
+  <rect x="450" y="360" width="310" height="220" class="box2"/><text x="485" y="405" class="text">Business Logic</text><text x="485" y="440" class="small">Offerwall router</text><text x="485" y="464" class="small">Wallet ledger</text><text x="485" y="488" class="small">Reward redemptions</text><text x="485" y="512" class="small">Trust score / fraud flags</text><text x="485" y="536" class="small">Profit rules / auto-pause</text>
+
+  <rect x="880" y="145" width="280" height="150" class="box"/><text x="915" y="185" class="text">Supabase</text><text x="915" y="218" class="small">Auth</text><text x="915" y="242" class="small">PostgreSQL</text><text x="915" y="266" class="small">Admin client server-side</text>
+  <rect x="880" y="375" width="280" height="160" class="box"/><text x="915" y="415" class="text">Data Domains</text><text x="915" y="448" class="small">Profiles, providers, tasks</text><text x="915" y="472" class="small">Conversions, wallet ledger</text><text x="915" y="496" class="small">Rewards, fraud, profit stats</text>
+
+  <rect x="1260" y="120" width="250" height="115" class="ext"/><text x="1290" y="160" class="text">CPALead</text><text x="1290" y="190" class="small">Offers and click flow</text>
+  <rect x="1260" y="280" width="250" height="115" class="ext"/><text x="1290" y="320" class="text">CPX Research</text><text x="1290" y="350" class="small">Surveys, callbacks</text>
+  <rect x="1260" y="440" width="250" height="115" class="ext"/><text x="1290" y="480" class="text">AdGem</text><text x="1290" y="510" class="small">Offerwall integration</text>
+  <rect x="1260" y="600" width="250" height="135" class="ext"/><text x="1290" y="640" class="text">Postback Providers</text><text x="1290" y="670" class="small">Token / HMAC validation</text><text x="1290" y="694" class="small">Conversion events</text>
+
+  <path d="M330 245 C380 245 400 215 450 215" class="arrow"/>
+  <path d="M330 465 C390 465 405 470 450 470" class="arrow"/>
+  <path d="M760 210 C810 210 830 220 880 220" class="arrow2"/>
+  <path d="M760 470 C810 470 830 455 880 455" class="arrow2"/>
+  <path d="M1160 220 C1205 220 1215 178 1260 178" class="arrow"/>
+  <path d="M1160 260 C1205 270 1215 330 1260 337" class="arrow"/>
+  <path d="M1160 465 C1210 470 1215 497 1260 497" class="arrow"/>
+  <path d="M1160 505 C1210 530 1215 655 1260 665" class="arrow"/>
+
+  <rect x="70" y="780" width="1440" height="120" fill="#0f172a" stroke="#334155" stroke-width="2" rx="24"/>
+  <text x="105" y="822" class="text">Security boundary</text>
+  <text x="105" y="856" class="small">Secrets, environment variables, Supabase service role keys, provider shared secrets, database dumps and full production logic are excluded from this public showcase.</text>
+</svg>
