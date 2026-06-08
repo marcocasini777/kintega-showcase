@@ -1,185 +1,182 @@
-# Kintega Showcase
+# Kintega
 
-Public portfolio showcase for **Kintega**, a full-stack SaaS web application for mobile offer discovery, credits, rewards and operational admin workflows.
+**Modern SaaS platform for rewards, offers and mobile monetization workflows.**
 
-> This is a **recruiter-safe showcase repository**. The production repository remains private. Sensitive implementation details, environment variables, credentials, full database policies and private business logic are intentionally excluded.
+Kintega is a full-stack SaaS platform designed to manage offerwalls, surveys, rewards, wallet systems and monetization flows through a modern web application architecture.
+
+> This repository is a public showcase version created for portfolio and recruitment purposes.  
+> The original production repository remains private. Sensitive business logic, environment variables, provider secrets and private infrastructure configuration are intentionally excluded.
+
+---
 
 ## Live Demo
 
-🌐 **https://kintega.com**
+🌐 **Website:** https://kintega.com
 
-## Product Summary
+---
 
-Kintega helps users discover verified mobile offers from advertising partners, earn platform credits after partner-approved completions, track wallet progress and redeem digital rewards.
+## Product Overview
 
-The project demonstrates the ability to build a real SaaS product with:
+Kintega helps users discover verified mobile offers, complete rewarded actions and manage credit-based reward systems through a scalable SaaS platform.
 
-- authentication and onboarding
-- mobile offerwall integrations
-- task/click tracking
-- provider postback handling
-- wallet ledger and credit accounting
-- reward goals and redemption flow
-- fraud checks and trust score logic
-- admin operations dashboard
+The platform includes:
+
+- public landing pages
+- onboarding and authentication flows
+- offerwall integrations
+- surveys and tasks
+- wallet and rewards system
+- redemption flow
+- admin dashboard
+- fraud and trust-score logic
 - provider profitability controls
-- multi-route full-stack architecture
+- multi-route SaaS architecture
 
-## Showcase Screenshots
-
-| Landing Page | Dashboard |
-|---|---|
-| ![Landing page](screenshots/landing-page.png) | ![Dashboard overview](screenshots/dashboard-overview.png) |
-
-| Offer Flow | Wallet |
-|---|---|
-| ![Offers flow](screenshots/offers-flow.png) | ![Wallet page](screenshots/wallet-page.png) |
-
-| Admin Operations |
-|---|
-| ![Admin operations](screenshots/admin-operations.png) |
+---
 
 ## Tech Stack
 
-**Frontend**
-- Next.js App Router
+### Frontend
+
+- Next.js
 - React
 - TypeScript
 - Tailwind CSS
 
-**Backend / Platform**
-- Next.js Route Handlers
+### Backend & Database
+
+- Supabase
+- PostgreSQL
 - Supabase Auth
-- Supabase/PostgreSQL
-- Server-side actions
-- Protected routes
+- Next.js Route Handlers
 
-**Integrations**
-- CPALead offerwall/offers
-- CPX Research surveys/offerwall/callbacks
-- AdGem offerwall
-- Generic provider postback layer
-- External advertiser conversion callbacks
+### Integrations
 
-**Deployment**
+- CPALead
+- CPX Research
+- AdGem
+- External advertiser callbacks
+- Provider postback systems
+
+### Deployment
+
 - Vercel
+
+---
 
 ## Key Features
 
-### User Application
-- Public landing page
-- Sign up / login / logout
-- Google auth callback flow
-- Password reset flow
-- Onboarding
-- Dashboard overview
-- Earn section
-- Surveys section
-- Tasks flow
-- Task launch and status pages
-- Wallet page
-- Rewards and reward goals
+### User Platform
+
+- User onboarding
+- Login / authentication
+- Offer discovery
+- Surveys and tasks
+- Wallet management
+- Rewards system
 - Redemption history
+- Responsive dashboard UI
 
-### Offerwall & Provider Logic
-- Provider routing layer
-- CPALead offer fetching
-- CPALead click tracking
-- CPX surveys and offerwall endpoints
-- CPX callback validation
-- AdGem offerwall endpoint
-- Generic postback route for provider conversion events
+### Offerwall & Reward Logic
 
-### Wallet & Rewards
-- Wallet account creation
+- Provider integrations
+- Offer tracking
+- Conversion callbacks
 - Credit ledger
-- Conversion-to-credit logic
-- Reward goal tracking
-- Reward redemption requests
-- Redemption history
+- Reward goals
+- Wallet accounting
 - Reversal handling
 
-### Admin Console
-- Admin dashboard
+### Admin Dashboard
+
 - Users management
-- Providers management
 - Tasks management
 - Rewards management
 - Redemptions review
-- Fraud/manual review workflows
-- Profitability controls
-- Provider and mapping-level profit actions
-- Daily profitability snapshots
-- Controlled auto-pause logic
+- Fraud review workflows
+- Provider profitability controls
+- Admin operations dashboard
 
-### Security / Reliability Concepts
-- Protected user routes
-- Admin-only route guards
-- Provider token/HMAC verification layer
-- IP hashing utilities
-- Click protection
-- Fraud flag creation
-- Trust score adjustments
-- Suspicious postback logging
-- Duplicate/reversal checks
+### Technical Features
 
-## Architecture
+- Protected routes
+- Supabase authentication
+- API route handlers
+- Server-side logic
+- Multi-provider architecture
+- Fraud prevention utilities
+- Responsive design
+- Cloud deployment on Vercel
 
-![Architecture overview](docs/architecture.svg)
+---
 
-More details:
+## Architecture Overview
 
-- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
-- [API and Integrations](docs/API_AND_INTEGRATIONS.md)
-- [Route Map](docs/ROUTE_MAP.md)
-- [Data Model Overview](docs/DATA_MODEL_OVERVIEW.md)
-- [Security and Privacy](docs/SECURITY_AND_PRIVACY.md)
-- [Showcase Scope](docs/SHOWCASE_SCOPE.md)
+![Kintega Architecture](./docs/architecture.svg)
 
-## Public Repository Structure
+Additional documentation:
 
-```text
-kintega-showcase/
-├── README.md
-├── RECRUITER_NOTES.md
-├── LICENSE.md
-├── docs/
-│   ├── architecture.svg
-│   ├── TECHNICAL_ARCHITECTURE.md
-│   ├── API_AND_INTEGRATIONS.md
-│   ├── ROUTE_MAP.md
-│   ├── DATA_MODEL_OVERVIEW.md
-│   ├── SECURITY_AND_PRIVACY.md
-│   └── SHOWCASE_SCOPE.md
-├── screenshots/
-│   ├── landing-page.png
-│   ├── dashboard-overview.png
-│   ├── offers-flow.png
-│   ├── wallet-page.png
-│   └── admin-operations.png
-└── components-demo/
-    ├── README.md
-    ├── PageHero.tsx
-    ├── StatCard.tsx
-    ├── StatusBadge.tsx
-    └── SmartEarnButton.tsx
-```
+- Technical Architecture
+- API & Integrations
+- Route Map
+- Data Model Overview
+- Security & Privacy
+
+---
+
+## Screenshots
+
+### Landing Page
+![Landing Page](./screenshots/landing-page.png)
+
+### Dashboard Overview
+![Dashboard Overview](./screenshots/dashboard-overview.png)
+
+### Offers & Tasks
+![Offers Flow](./screenshots/offers-flow.png)
+
+### Wallet & Rewards
+![Wallet Page](./screenshots/wallet-page.png)
+
+### Admin Operations
+![Admin Operations](./screenshots/admin-operations.png)
+
+---
 
 ## What I Built
 
-I designed and developed the application end-to-end, including:
+I designed and developed the platform end-to-end, including:
 
-- product flows and UX structure
-- user-facing dashboard and reward flows
-- provider integrations and API routes
-- Supabase auth/database integration
+- frontend architecture
+- responsive dashboard UI
+- reward and wallet logic
+- provider integrations
+- API routes
 - admin workflows
-- wallet and redemption logic
-- fraud/profitability support modules
+- Supabase integration
+- authentication system
+- profitability tools
+- fraud-prevention support systems
 - Vercel deployment setup
 
-## Notes for Recruiters
+---
 
-This repository is intended to show product thinking, SaaS architecture, UI structure and full-stack reasoning without exposing production secrets or proprietary implementation details.
+## Code Samples
 
-For live product context: **https://kintega.com**
+This repository includes simplified showcase components inside `/components-demo`.
+
+They demonstrate:
+
+- component architecture
+- reusable UI patterns
+- TypeScript structure
+- dashboard composition
+- SaaS-oriented frontend organization
+
+---
+
+## Repository Purpose
+
+This public repository exists to show recruiters, founders and technical reviewers how Kintega was structured and what kind of SaaS platform was built.
+
+The full production application remains private for business and security reasons.
